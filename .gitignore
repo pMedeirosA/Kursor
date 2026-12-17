@@ -1,0 +1,11 @@
+App/
+Fonte/sdk/
+Fonte/sdk.zip
+__pycache__/
+*.pyc
+*.reg
+*.zip
+studio.json
+prefs.json
+original.json
+previous.json
